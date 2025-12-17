@@ -1,0 +1,28 @@
+WIDTH, HEIGHT = 900, 600
+FPS = 60
+
+# Colors
+BG = (8, 8, 12)
+FLOOR = (14, 14, 20)
+UI = (240, 240, 245)
+UI_DIM = (185, 185, 195)
+ACCENT = (120, 200, 255)
+RED = (240, 80, 80)
+
+# Vision colors (RGBA)
+YELLOW_CONE = (255, 235, 120, 95)
+YELLOW_CORE = (255, 245, 170, 150)
+
+# Map size (columns x rows). Levels must match this.
+COLS, ROWS = 19, 12
+
+ASSETS_DIR = "assets"
+SFX_DIR = "assets/sfx"
+MUSIC_DIR = "assets/music"
+
+PLAYER_SPEED = 3
+GUARD_BASE_SPEED = 1.8
+GUARD_BASE_RANGE_TILES = 4.8
+GUARD_RANGE_GROW_TILES = 0.6
+GUARD_BASE_FOV_DEG = 70
+GUARD_FOV_GROW_TILES = 10
